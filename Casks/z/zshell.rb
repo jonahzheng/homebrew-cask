@@ -1,6 +1,6 @@
 cask "zshell" do
-  version "1.118.4,321"
-  sha256 "3d44cc1322e926edfbf5af06aef4cc73b213423b95c1a147b73c82bbcdf37106"
+  version "1.124.0,327"
+  sha256 "bfdf5b169e291131994b3741241d05e2773c7d5f953af2958f02f77375df7700"
 
   url "https://zshell.net/updates/ZShell-#{version.csv.first}+#{version.csv.second}-macos.dmg"
   name "ZShell"
